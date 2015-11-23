@@ -36,3 +36,12 @@ Compression ratio of DCT image compression.
 | sinan.img      | %                 |
 
 Compression ration of speech compression method.
+
+| File           | Compression ratio |
+|----------------|-------------------|
+| berk.raw       | %                 |
+| gabe.raw       | %                 |
+| pat1.raw       | %                 |
+| pat2.raw       | %                 |
+| testf.raw      | %                 |
+| testm.raw      | %                 |
