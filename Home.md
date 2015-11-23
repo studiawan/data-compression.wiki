@@ -24,7 +24,7 @@ Compression ratio of dataset from Canterbury dataset.
 
 Compression ratio of DCT image compression.
 | File           | Compression ratio |
-|----------------| %                 |
+|----------------|-------------------|
 | bookshelf1.img | %                 |
 | bookshelf2.img | %                 |
 | earth.img      | %                 |
