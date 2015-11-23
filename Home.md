@@ -3,6 +3,7 @@ Welcome to the data-compression wiki!
 Compression ratio of dataset from Canterbury dataset.
 
 | File | Huffman | Adaptive Huffman |
+|------|---------|------------------|
 | alice29.txt | % | % |
 | asyoulik.txt | % | % |
 | cp.html | % | % |
