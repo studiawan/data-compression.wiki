@@ -23,6 +23,7 @@ Compression ratio of dataset from Canterbury dataset.
 | xargs.1      | % | %  | % | %  | %    | %     | %      |
 
 Compression ratio of DCT image compression.
+
 | File           | Compression ratio |
 |----------------|-------------------|
 | bookshelf1.img | %                 |
