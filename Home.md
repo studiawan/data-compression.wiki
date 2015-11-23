@@ -1,8 +1,11 @@
 Welcome to the data-compression wiki!
 
 Compression ratio of dataset from Canterbury dataset.
-
-| File | Huffman | Adaptive Huffman |
+H: Huffman
+AH: Adaptive Huffman
+A: Arithmetic
+An: Arithmetic_n
+| File | H | AH | A | An | LZSS | LZW12 | LZW15v |
 |------|---------|------------------|
 | alice29.txt | % | % |
 | asyoulik.txt | % | % |
