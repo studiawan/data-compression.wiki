@@ -5,7 +5,7 @@ Compression ratio of dataset from Canterbury dataset.
 - AH: Adaptive Huffman
 - A: Arithmetic
 - An: Arithmetic_n
-- LZSS: Lempel Ziv Storer–Szymanski
+- LZSS: Lempel Ziv Storer Szymanski
 - LZW: Lempel Ziv Welch
 
 | File         | H | AH | A | An | LZSS | LZW12 | LZW15v |
@@ -21,3 +21,17 @@ Compression ratio of dataset from Canterbury dataset.
 | ptt5         | % | %  | % | %  | %    | %     | %      |
 | sum          | % | %  | % | %  | %    | %     | %      |
 | xargs.1      | % | %  | % | %  | %    | %     | %      |
+
+Compression ratio of DCT image compression.
+| File           | Compression ratio |
+|----------------| %                 |
+| bookshelf1.img | %                 |
+| bookshelf2.img | %                 |
+| earth.img      | %                 |
+| elif.img       | %                 |
+| omaha.img      | %                 |
+| sena.img       | %                 |
+| sensin.img     | %                 |
+| sinan.img      | %                 |
+
+Compression ration of speech compression method.
