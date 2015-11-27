@@ -10,17 +10,17 @@ Compression ratio of dataset from Canterbury dataset.
 
 | File         | H | AH | A | An | LZSS | LZW12 | LZW15v |
 |--------------|---|----|---|----|------|-------|--------|
-| alice29.txt  | % | %  | % | %  | %    | %     | %      |
-| asyoulik.txt | % | %  | % | %  | %    | %     | %      |
-| cp.html      | % | %  | % | %  | %    | %     | %      |
-| fields.c     | % | %  | % | %  | %    | %     | %      |
-| grammar.lsp  | % | %  | % | %  | %    | %     | %      |
-| kennedy.xls  | % | %  | % | %  | %    | %     | %      |
-| lcet10.txt   | % | %  | % | %  | %    | %     | %      |
-| plrabn12.txt | % | %  | % | %  | %    | %     | %      |
-| ptt5         | % | %  | % | %  | %    | %     | %      |
-| sum          | % | %  | % | %  | %    | %     | %      |
-| xargs.1      | % | %  | % | %  | %    | %     | %      |
+| alice29.txt  | % | 43%| % | %  | %    | %     | %      |
+| asyoulik.txt | % | 39%| % | %  | %    | %     | %      |
+| cp.html      | % | 34%| % | %  | %    | %     | %      |
+| fields.c     | % | 36%| % | %  | %    | %     | %      |
+| grammar.lsp  | % | 39%| % | %  | %    | %     | %      |
+| kennedy.xls  | % | 57%| % | %  | %    | %     | %      |
+| lcet10.txt   | % | 42%| % | %  | %    | %     | %      |
+| plrabn12.txt | % | 43%| % | %  | %    | %     | %      |
+| ptt5         | % | 80%| % | %  | %    | %     | %      |
+| sum          | % | 33%| % | %  | %    | %     | %      |
+| xargs.1      | % | 36%| % | %  | %    | %     | %      |
 
 Compression ratio of DCT image compression.
 
