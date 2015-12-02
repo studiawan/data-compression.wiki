@@ -42,6 +42,6 @@ Compression ration of speech compression method.
 | berk.raw       | %                 |
 | gabe.raw       | %                 |
 | pat1.raw       | 1%                 |
-| pat2.raw       | %                 |
+| pat2.raw       | 2%                 |
 | testf.raw      | %                 |
 | testm.raw      | %                 |
