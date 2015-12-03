@@ -44,4 +44,4 @@ Compression ration of speech compression method.
 | pat1.raw       | 1%                 |
 | pat2.raw       | 1%                 |
 | testf.raw      | 1%                 |
-| testm.raw      | %                 |
+| testm.raw      | 1%                 |
