@@ -10,17 +10,17 @@ Compression ratio of dataset from Canterbury dataset.
 
 | File         | H | AH |  A  | An | LZSS | LZW12 | LZW15v |
 |--------------|---|----|-----|----|------|-------|--------|
-| alice29.txt  | % | 43%| 42% | %  | %    | %     | %      |
-| asyoulik.txt | % | 39%| 37% | %  | %    | %     | %      |
-| cp.html      | % | 34%| 32% | %  | %    | %     | %      |
-| fields.c     | % | 36%| 37% | %  | %    | %     | %      |
-| grammar.lsp  | % | 39%| 50% | %  | %    | %     | %      |
+| alice29.txt  | % | 43%| 43% | %  | %    | %     | %      |
+| asyoulik.txt | % | 39%| 40% | %  | %    | %     | %      |
+| cp.html      | % | 34%| 34% | %  | %    | %     | %      |
+| fields.c     | % | 36%| 36% | %  | %    | %     | %      |
+| grammar.lsp  | % | 39%| 39% | %  | %    | %     | %      |
 | kennedy.xls  | % | 57%| 54% | %  | %    | %     | %      |
-| lcet10.txt   | % | 42%| 40% | %  | %    | %     | %      |
-| plrabn12.txt | % | 43%| 42% | %  | %    | %     | %      |
+| lcet10.txt   | % | 42%| 42% | %  | %    | %     | %      |
+| plrabn12.txt | % | 43%| 44% | %  | %    | %     | %      |
 | ptt5         | % | 80%| 79% | %  | %    | %     | %      |
 | sum          | % | 33%| 32% | %  | %    | %     | %      |
-| xargs.1      | % | 36%| 25% | %  | %    | %     | %      |
+| xargs.1      | % | 36%| 36% | %  | %    | %     | %      |
 
 Compression ratio of DCT image compression.
 
