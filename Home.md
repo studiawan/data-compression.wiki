@@ -26,14 +26,14 @@ Compression ratio of DCT image compression.
 
 | File           | Compression ratio |
 |----------------|-------------------|
-| bookshelf1.img | %                 |
-| bookshelf2.img | %                 |
-| earth.img      | %                 |
-| elif.img       | %                 |
-| omaha.img      | %                 |
-| sena.img       | %                 |
-| sensin.img     | %                 |
-| sinan.img      | %                 |
+| bookshelf1.img | 98%               |
+| bookshelf2.img | 98%               |
+| earth.img      | 98%               |
+| elif.img       | 98%               |
+| omaha.img      | 98%               |
+| sena.img       | 98%               |
+| sensin.img     | 98%               |
+| sinan.img      | 98%               |
 
 Compression ration of speech compression method.
 
