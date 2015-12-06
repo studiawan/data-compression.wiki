@@ -10,10 +10,10 @@ Compression ratio of dataset from Canterbury dataset.
 
 | File         | H | AH |  A  | An | LZSS | LZW12 | LZW15v |
 |--------------|---|----|-----|----|------|-------|--------|
-| alice29.txt  | % | 43%| 41% | %  | %    | %     | %      |
+| alice29.txt  | % | 43%| 42% | %  | %    | %     | %      |
 | asyoulik.txt | % | 39%| 37% | %  | %    | %     | %      |
 | cp.html      | % | 34%| 32% | %  | %    | %     | %      |
-| fields.c     | % | 36%| 36% | %  | %    | %     | %      |
+| fields.c     | % | 36%| 37% | %  | %    | %     | %      |
 | grammar.lsp  | % | 39%| 50% | %  | %    | %     | %      |
 | kennedy.xls  | % | 57%| 54% | %  | %    | %     | %      |
 | lcet10.txt   | % | 42%| 40% | %  | %    | %     | %      |
