@@ -65,13 +65,13 @@ Compression ratio of Uniform Quantization image compression.
 
 Compression ration of CARMAN.
 
-| File           | Compression ratio |
-|----------------|-------------------|
-| alice29.txt    | 51%                |
-| grammar.lsp    | 58%                |
-| kennedy.xls    | 67%                |
-| ptt5           | 79%                |
-| sum            | 53%                |
-| xargs.1        | 50%                |
-| pat1.raw       | 2%                 |
-| pat2.raw       | 0%                 |
+| File           | Compression ratio | Method |
+|----------------|-------------------|--------|
+| alice29.txt    | 51%               | LZSS   |
+| grammar.lsp    | 58%               | LZSS   |
+| kennedy.xls    | 67%               | LZSS   |
+| ptt5           | 79%               | LZSS   |
+| sum            | 53%               | LZSS   |
+| xargs.1        | 50%               | LZSS   |
+| pat1.raw       | 2%                | LZSS   |
+| pat2.raw       | 0%                | Store  |
