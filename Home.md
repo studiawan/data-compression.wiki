@@ -68,10 +68,25 @@ Compression ration of CARMAN.
 | File           | Compression ratio | Method |
 |----------------|-------------------|--------|
 | alice29.txt    | 51%               | LZSS   |
+| asyoulik.txt   | 47%               | LZSS   |
+| cp.html        | 55%               | LZSS   | 
+| fields.c       | 65%               | LZSS   |
 | grammar.lsp    | 58%               | LZSS   |
 | kennedy.xls    | 67%               | LZSS   |
+| lcet10.txt     | 67%               | LZSS   |
+| plrabn12.txt   | 67%               | LZSS   |
 | ptt5           | 79%               | LZSS   |
 | sum            | 53%               | LZSS   |
 | xargs.1        | 50%               | LZSS   |
-| pat1.raw       | 2%                | LZSS   |
+| pat1.raw       | 2%                | LZSS   | 
 | pat2.raw       | 0%                | Store  |
+| testf.raw      | 0%                | Store  | 
+| testm.raw      | 0%                | Store  |
+| bookshelf1.img | 9%                | LZSS   |
+| bookshelf2.img | 20%               | LZSS   |
+| earth.img      | 42%               | LZSS   |
+| elif.img       | 27%               | LZSS   |
+| omaha.img      | 11%               | LZSS   |
+| sena.img       | 24%               | LZSS   |
+| sensin.img     | 8%                | LZSS   |
+| sinan.img      | 11%               | LZSS   |
