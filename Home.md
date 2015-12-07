@@ -41,8 +41,6 @@ Compression ration of speech compression method.
 
 | File           |Raw Size  |Compressed Size | Compression ratio |
 |----------------|----------|----------------|-------------------|
-| berk.raw       |          |                |%                  |
-| gabe.raw       |          |                |%                  |
 | pat1.raw       |144738    |                |1%                 |
 | pat2.raw       |58974     |                |1%                 |
 | testf.raw      |12372     |                |%                  |
