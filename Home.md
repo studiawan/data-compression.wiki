@@ -39,14 +39,14 @@ Compression ratio of DCT image compression.
 
 Compression ration of speech compression method.
 
-| File           | Compression ratio |
-|----------------|-------------------|
-| berk.raw       | %                 |
-| gabe.raw       | %                 |
-| pat1.raw       | 1%                 |
-| pat2.raw       | 1%                 |
-| testf.raw      | 1%                 |
-| testm.raw      | 1%                 |
+| File           |Raw Size  |Compressed Size | Compression ratio |
+|----------------|----------|----------------|-------------------|
+| berk.raw       |          |                |%                  |
+| gabe.raw       |          |                |%                  |
+| pat1.raw       |144738    |                |1%                 |
+| pat2.raw       |58974     |                |1%                 |
+| testf.raw      |12372     |                |%                  |
+| testm.raw      |8470      |                |1%                 |
 
 ###Introduction to Data Compression e-book.
 
