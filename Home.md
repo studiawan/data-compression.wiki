@@ -64,11 +64,12 @@ Compression ratio of Uniform Quantization image compression.
 | sinan.img      | 12.536621 % | 25.036621 % | 37.536621 % | 50.036621 % | 62.536621 % | 75.036621 % | 87.536621 % |
 
 Compression ration of CARMAN.
+
 | File           | Compression ratio |
 |----------------|-------------------|
-| alice29.txt    |        51%        |
-| grammar.lsp    |        58%        |
-| kennedy.xls    |        67%        |
-| ptt5           |        79%        |
-| sum            |        53%        |
-| xargs.1        |        50%        |
+| alice29.txt    | 51%                 |
+| grammar.lsp    | 58%                 |
+| kennedy.xls    | 67%                 |
+| ptt5           | 79%                 |
+| sum            | 53%                 |
+| xargs.1        | 50%                 |
