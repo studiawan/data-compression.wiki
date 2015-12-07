@@ -67,9 +67,11 @@ Compression ration of CARMAN.
 
 | File           | Compression ratio |
 |----------------|-------------------|
-| alice29.txt    | 51%                 |
-| grammar.lsp    | 58%                 |
-| kennedy.xls    | 67%                 |
-| ptt5           | 79%                 |
-| sum            | 53%                 |
-| xargs.1        | 50%                 |
+| alice29.txt    | 51%                |
+| grammar.lsp    | 58%                |
+| kennedy.xls    | 67%                |
+| ptt5           | 79%                |
+| sum            | 53%                |
+| xargs.1        | 50%                |
+| pat1.raw       | 2%                 |
+| pat2.raw       | 0%                 |
