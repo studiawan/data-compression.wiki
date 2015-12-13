@@ -43,7 +43,7 @@ Compression ration of speech compression method.
 |----------------|----------|----------------|-------------------|
 | pat1.raw       |144738    |                |1%                 |
 | pat2.raw       |58974     |                |1%                 |
-| testf.raw      |12372     |                |%                  |
+| testf.raw      |12372     |                |1%                  |
 | testm.raw      |8470      |                |1%                 |
 
 ###Introduction to Data Compression e-book.
