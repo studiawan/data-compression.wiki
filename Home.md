@@ -41,10 +41,10 @@ Compression ration of speech compression method.
 
 | File           |Raw Size  |Compressed Size | Compression ratio |
 |----------------|----------|----------------|-------------------|
-| pat1.raw       |144738    |                |1%                 |
-| pat2.raw       |58974     |                |1%                 |
-| testf.raw      |12372     |                |1%                  |
-| testm.raw      |8470      |                |1%                 |
+| pat1.raw       |144738    |144731          |1%                 |
+| pat2.raw       |58974     |58967           |1%                 |
+| testf.raw      |12372     |12365           |1%                 |
+| testm.raw      |8470      |8463            |1%                 |
 
 ###Introduction to Data Compression e-book.
 
